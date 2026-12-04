@@ -55,8 +55,10 @@ class EclipsBle extends BluetoothLowEnergy.BleDelegate {
             });
             setState("Profil");
         } catch (e) {
-            log("registerProfile fehlgeschlagen: " + e.getErrorMessage());
-            setState("Profilfehler");
+            // "Too Many Profiles": Profil einer früheren Instanz ist meist noch registriert
+            // (im Simulator bei jedem Neustart) → trotzdem scannen.
+            log("registerProfile fehlgeschlagen: " + e.getErrorMessage() + " – scanne trotzdem");
+            startScan();
         }
     }
 

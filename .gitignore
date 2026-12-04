@@ -10,3 +10,4 @@ CLAUDE.md
 # Entwicklerschlüssel nie ins Repo
 *.der
 *.pem
+test-logs/
