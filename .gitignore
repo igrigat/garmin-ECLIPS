@@ -1,0 +1,12 @@
+bin/
+.DS_Store
+
+# Private Gerätedaten (Seriennummer, Kopplungscode)
+*.local.md
+
+# Lokale Arbeitsnotizen für Claude Code (nicht im Repo)
+CLAUDE.md
+
+# Entwicklerschlüssel nie ins Repo
+*.der
+*.pem

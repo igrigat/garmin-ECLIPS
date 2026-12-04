@@ -1,0 +1,7 @@
+project.manifest = manifest.xml
+
+# Kopplungsvariante wählen (siehe CLAUDE.md, „Machbarkeitstest“):
+#   Variante A (Standard): verbinden, dann Device.requestBond()      → strategySecure ausschließen
+#   Variante B:            setConnectionStrategy(SECURE_PAIR_BOND)   → strategyDefault ausschließen
+# tools/build.sh setzt das per Parameter; hier steht der Standard.
+base.excludeAnnotations = strategySecure
